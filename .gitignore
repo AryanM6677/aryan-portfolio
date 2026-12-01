@@ -1,0 +1,11 @@
+# Local browser-QA artifacts
+qa-*.png
+qa-cdp.mjs
+qa-static.mjs
+design-evidence.json
+enhance-portfolio.mjs
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/

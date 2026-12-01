@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aryanmodi1509.com/sitemap.xml
+
